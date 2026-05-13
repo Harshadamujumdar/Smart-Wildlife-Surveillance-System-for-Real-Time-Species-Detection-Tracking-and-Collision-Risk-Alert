@@ -1,0 +1,2 @@
+# Smart-Wildlife-Surveillance-System-for-Real-Time-Species-Detection-Tracking-and-Collision-Risk-Alert
+Implemented YOLOv8 and Deep SORT for real-time animal detection and multi-object tracking on roadside footage, targeting accident prevention on roads as well as in wildlife zones. Developed collision risk alert logic and species count tracking pipeline, building deep learning system for conservation and road safety monitoring.
